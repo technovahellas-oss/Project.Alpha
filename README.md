@@ -42,7 +42,7 @@ npm run build
 
 ## Initial Admin Setup
 
-1. Open the app and click **Sign in** using the verified Admin account (`technovahellas@gmail.com`).
+1. Open the app and click **Sign in** using the verified Admin account .
 2. Visit **`/admin`** in the navigation bar.
 3. Under **Overview**, click **Seed starter catalog** once to create the 6 categories, 10 BDT products, delivery settings (`৳60` / `৳120` / `৳3,000`), and Bangladesh delivery zones.
 
